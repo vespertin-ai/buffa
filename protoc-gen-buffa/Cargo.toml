@@ -1,5 +1,6 @@
 [package]
 name = "protoc-gen-buffa"
+publish = ["cerebral"]
 description = "protoc plugin for generating Rust code with buffa"
 version.workspace = true
 edition.workspace = true

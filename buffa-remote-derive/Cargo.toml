@@ -1,5 +1,6 @@
 [package]
 name = "buffa-remote-derive"
+publish = ["cerebral"]
 description = "Derive macros that implement buffa's pluggable owned-type traits (ProtoString, ProtoBytes, ProtoList, ProtoBox, MapStorage) for a newtype wrapping a foreign remote type"
 version.workspace = true
 edition.workspace = true

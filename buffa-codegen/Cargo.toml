@@ -1,5 +1,6 @@
 [package]
 name = "buffa-codegen"
+publish = ["cerebral"]
 description = "Shared code generation logic for buffa (descriptor → Rust source)"
 version.workspace = true
 edition.workspace = true

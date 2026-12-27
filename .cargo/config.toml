@@ -1,0 +1,4 @@
+# The vespertin-ai fork publishes to the cerebral registry, and its crates name each other
+# there. The token comes from the caller's environment or credentials.
+[registries.cerebral]
+index = "sparse+https://crates.cerebral.work/api/v1/crates/"

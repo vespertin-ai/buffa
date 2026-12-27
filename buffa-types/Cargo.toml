@@ -1,5 +1,6 @@
 [package]
 name = "buffa-types"
+publish = ["cerebral"]
 description = "Protobuf well-known types for buffa"
 version.workspace = true
 edition.workspace = true

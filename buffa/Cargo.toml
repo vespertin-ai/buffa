@@ -1,5 +1,6 @@
 [package]
 name = "buffa"
+publish = ["cerebral"]
 description = "A pure Rust Protocol Buffers implementation with first-class editions support"
 version.workspace = true
 edition.workspace = true

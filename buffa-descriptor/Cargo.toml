@@ -1,5 +1,6 @@
 [package]
 name = "buffa-descriptor"
+publish = ["cerebral"]
 description = "Protobuf descriptor types (FileDescriptorProto, DescriptorProto, ...) for buffa"
 version.workspace = true
 edition.workspace = true

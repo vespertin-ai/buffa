@@ -1,5 +1,6 @@
 [package]
 name = "buffa-proto-options"
+publish = ["cerebral"]
 description = "Rust types for buffa's custom protobuf options (buffa/ext/options.proto)"
 version.workspace = true
 edition.workspace = true

@@ -1,5 +1,6 @@
 [package]
 name = "protoc-gen-buffa-packaging"
+publish = ["cerebral"]
 description = "protoc plugin that emits a mod.rs module tree for buffa per-file output"
 version.workspace = true
 edition.workspace = true

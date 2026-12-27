@@ -1,5 +1,6 @@
 [package]
 name = "buffa-build"
+publish = ["cerebral"]
 description = "Build-time integration for buffa (use in build.rs)"
 version.workspace = true
 edition.workspace = true
